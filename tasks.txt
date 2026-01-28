@@ -1,0 +1,7 @@
+Coding|1
+Sweeping The Compound|0
+Playing Chess|1
+Writing New Code|0
+Working Out|0
+Gym|0
+Praying|0
